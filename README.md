@@ -1,45 +1,49 @@
 # Delphinus
 
-[![Descargar APK](https://img.shields.io/badge/Descargar_APK-v1.2.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/NotAYeen/delphinus/releases/download/1.2.0/Delphinus.apk)
+[![Descargar APK](https://img.shields.io/badge/Descargar_APK-v1.3.0-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/NotAYeen/delphinus/releases/download/1.3.0/Delphinus.apk)
 
-Delphinus es una herramienta integral y elegante desarrollada en Flutter, diseñada específicamente para diseñadores de moda, sastres y ateliers que buscan llevar la gestión de su flujo de trabajo al siguiente nivel. Con un diseño intuitivo con soporte total para Modo Oscuro y Claro, Delphinus centraliza desde la inspiración hasta la entrega del proyecto final.
+Delphinus es una aplicacion Android para talleres de moda, costura y sastreria. Reune fichas de clientes, medidas, encargos, agenda de citas, cotizaciones, lookbook y referencias visuales en un solo lugar, sin depender de internet ni crear cuentas.
 
-## Características Principales
+## Que puedes hacer con Delphinus
 
-### Gestión Avanzada de Clientes y Medidas
-- Fichas Técnicas Detalladas: Perfiles por cliente con información de contacto, tipo de trabajo y tabla de medidas personalizable.
-- Comparador Histórico de Medidas: Registro cronológico de tomas de medidas con cálculo automático de variaciones (deltas) respecto a tomas anteriores.
-- Perfiles de Medida: Plantillas estandarizadas aplicables a nuevos clientes con un solo toque.
-- Importación de Contactos: Agrega clientes directamente desde la libreta de direcciones del dispositivo.
-- Avisos Rápidos por WhatsApp: Envío de notificaciones directas mediante plantillas para pruebas de vestuario, prendas listas y citas.
-- Exportación Profesional: Exporta la tabla de medidas a hojas de cálculo (.xlsx) o genera recibos en PDF.
+### Clientes, grupos y fichas tecnicas
+- Fichas por cliente con datos de contacto, tipo de prenda, notas, estado del proyecto y tabla de medidas personalizable.
+- Pedidos compartidos para agrupar varias clientas en un mismo evento o encargo, con filtros por Todos, Grupos y Sin grupo.
+- Comparador historico de medidas con fecha y calculo automatico de diferencias respecto a tomas anteriores.
+- Plantillas de medidas reutilizables e importacion de contactos desde la agenda del telefono.
+- Seccion de presupuesto al final de la ficha y contraida por defecto para mantener los precios ocultos si la clienta mira la pantalla.
+- Exportacion de medidas a Excel (.xlsx) y recibos en PDF.
 
-### Cotizador Inteligente
-- Calcula presupuestos sumando materiales, patrones base y transformaciones.
-- Ajuste de porcentaje de ganancia en tiempo real.
-- Generación de recibos formales en PDF o texto compartibles por mensajería.
+### Agenda de citas y Google Calendar
+- Vista dedicada de citas filtrable por Hoy, Proximas, Atrasadas, Completadas y Todas.
+- Opcion de crear una cita suelta o vincularla a un pedido nuevo en Encargos.
+- Recordatorios locales con antelacion configurable (a la hora, 15 min, 30 min, 1 hora, 2 horas o 1 dia antes) y boton de prueba en Ajustes.
+- Sincronizacion automatica con Google Calendar del dispositivo cuando el usuario la autoriza: crea, actualiza y elimina el evento sin salir de la app.
+- Avisos rapidos por WhatsApp con fecha, hora y tipo de cita.
 
-### Inspiración y Moodboard
-- Muro visual de referencias textiles y prendas.
-- Análisis de Color: Extracción automática de paletas dominantes y de contraste.
-- Visor de imágenes a pantalla completa con zoom táctil y navegación fluida.
+### Cotizador
+- Suma de materiales, patrones base, transformaciones y horas de trabajo (horas por tarifa por hora).
+- Margen de ganancia ajustable en tiempo real y soporte decimal con coma o punto.
+- Texto de cotizacion listo para enviar por WhatsApp sin emojis, con total estimado de materiales, nota sobre posibles ajustes de precio o tela al trazar el patron y linea de mano de obra.
 
-### Portafolio (Lookbook)
-- Catálogo visual de prendas terminadas con rejilla interactiva.
-- Procesamiento de imágenes optimizado en segundo plano para máxima fluidez.
-- Exportación de múltiples diseños a catálogo PDF de presentación.
+### Lookbook e inspiracion
+- Galeria propia por cada diseno guardado: visor deslizante, pantalla completa con zoom, tira de miniaturas, seleccion de portada y carga de varias fotos a la vez.
+- Exportacion de uno o varios disenos a catalogo PDF.
+- Muro de inspiracion con extraccion automatica de paletas de color dominantes.
 
-### Panel de Control (Dashboard)
-- Proyectos activos y estado del taller.
-- Lista de Compras: Registro y seguimiento de insumos, telas y mercería pendientes.
-- Notas Rápidas: Bloque de notas autoexpansible para anotaciones del taller.
+### Panel de inicio
+- Resumen de proyectos activos, citas del dia, lista de compras de insumos y notas rapidas autoexpansibles.
 
-### Accesibilidad y Experiencia Visual
-- Conformidad con estándares WCAG 2.1 (AA/AAA) en contraste de textos, controles y estados.
-- Paleta de color personalizable por la usuaria con cálculo dinámico de legibilidad.
+### Accesibilidad y temas de color
+- 11 paletas de color predefinidas (Terracota mas 10 temas nuevos) en modo claro, oscuro o automatico por hora.
+- Edicion individual de los 10 colores de la paleta desde Ajustes.
+- Contraste revisado en ambos modos segun WCAG 2.1 AA/AAA. El color del texto sobre botones y etiquetas se calcula por luminancia para evitar combinaciones ilegibles, y si un color elegido baja el contraste la app lo avisa con texto.
+- Los avisos, errores y estados vacios se comunican con texto e icono, no solo con color.
 
-### Tecnología y Privacidad
-- Desarrollado con Flutter y Dart.
-- 100% Offline: Almacenamiento local seguro en el dispositivo. Sin rastreo, sin cuentas externas y con respaldo completo exportable en archivo ZIP.
+### Privacidad y datos offline
+- Todos los datos y fotos se guardan de forma local en el dispositivo.
+- No requiere registro, no usa servidores propios ni envia informacion a terceros.
+- Respaldo completo exportable y restaurable en archivo ZIP.
+- Actualizaciones opcionales descargables dentro de la propia app con autorizacion previa del usuario.
 
-[Ver notas completas de la versión 1.2.0](https://github.com/NotAYeen/delphinus/releases/tag/1.2.0)
+[Ver notas completas de la version 1.3.0](https://github.com/NotAYeen/delphinus/releases/tag/1.3.0)
